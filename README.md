@@ -10,3 +10,9 @@ An Amazon-inspired e-commerce website built using HTML and CSS, featuring a clea
 ![Shopping Section](Screenshots/Screenshot%20%28158%29.png)
 
 ![Amazon Clone Preview](Screenshots/Screenshot%20%28159%29.png)
+
+# Key Technologies
+
+- HTML5 – Website structure.
+- CSS3 – Styling and responsive layout.
+- Git & GitHub – Version control and project hosting.
